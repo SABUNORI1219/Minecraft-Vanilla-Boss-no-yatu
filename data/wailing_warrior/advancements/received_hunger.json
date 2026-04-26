@@ -1,0 +1,23 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:entity_hurt_player",
+        "conditions": {
+          "damage": {
+            "blocked": false,
+            "type": {
+              "is_projectile": true,
+              "direct_entity": {
+                "type": "minecraft:arrow",
+                "nbt": "{Tags:[\"effect_3\"]}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "wailing_warrior:boss_skill/warrior/received_hunger"
+    }
+  }
+ 

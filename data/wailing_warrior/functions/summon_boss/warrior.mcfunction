@@ -1,0 +1,11 @@
+    particle poof ~ ~1 ~ 1.0 1.0 1.0 0.5 30
+    summon wither_skeleton ~ ~3.5 ~ {Tags:["boss3"],CustomName:'{"text":"⚔ 嘆きの戦士 ⚔","color":"dark_aqua","bold":true}',CustomNameVisible:0b,Health:1000,Attributes:[{Name:"generic.max_health",Base:1000},{Name:"generic.movement_speed",Base:0.30},{Name:"generic.follow_range",Base:100}],HandItems:[{id:"bow",Count:1b,tag:{Enchantments:[{id:"power",lvl:5s},{id:"flame",lvl:1s},{id:"punch",lvl:2s}],Unbreakable:1b}},{id:"shield",Count:1b,tag:{Enchantments:[{id:"mending",lvl:1s}],BlockEntityTag:{Patterns:[{Pattern:"dls",Color:0},{Pattern:"mr",Color:10},{Pattern:"dls",Color:15},{Pattern:"mc",Color:2},{Pattern:"flo",Color:15}],Base:15}}}],ArmorItems:[{id:"netherite_boots",Count:1b,tag:{Enchantments:[{id:"protection",lvl:4s},{id:"depth_strider",lvl:3s},{id:"frost_walker",lvl:2s},{id:"feather_falling",lvl:4s},{id:"soul_speed",lvl:3s}],Unbreakable:1b}},{id:"netherite_leggings",Count:1b,tag:{Enchantments:[{id:"protection",lvl:4s},{id:"swift_sneak",lvl:3s}],Unbreakable:1b}},{id:"netherite_chestplate",Count:1b,tag:{Enchantments:[{id:"protection",lvl:4s}],Unbreakable:1b}},{id:"netherite_helmet",Count:1b,tag:{Enchantments:[{id:"protection",lvl:4s},{id:"respiration",lvl:3s},{id:"aqua_affinity",lvl:1s}],Unbreakable:1b}}],HandDropChances:[0.0f,0.0f],ArmorDropChances:[0.0f,0.0f,0.0f,0.0f],DeathLootTable:"minecraft:empty",PersistenceRequired:1b,Passengers:[{id:"armor_stand",Tags:["boss4"],Marker:1b,Invisible:1b,Small:1b,NoBasePlate:1b}]}
+    bossbar set minecraft:warrior players @a
+    bossbar set minecraft:warrior visible true
+    title @a title {"text":"! ボス出現 !","color":"red","bold":true}
+    title @a subtitle {"text":"嘆きの戦士","color":"dark_aqua","italic":true}
+    playsound entity.allay.death master @a ~ ~ ~ 1 1
+    scoreboard players set @e[tag=boss3,limit=1,sort=nearest] default_cooldown_2 0
+    function wailing_warrior:boss_skill/warrior/random_potion
+    scoreboard players set @e[tag=boss3,limit=1,sort=nearest] launch_cooldown 0
+    scoreboard players set @e[tag=boss3,limit=1,sort=nearest] replace_cooldown 0

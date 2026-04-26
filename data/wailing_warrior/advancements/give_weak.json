@@ -1,0 +1,35 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:entity_hurt_player",
+        "conditions": {
+          "damage": {
+            "blocked": false,
+            "source_entity": {
+              "type": "minecraft:wither_skeleton",
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:trident"
+                  ],
+                  "enchantments": [
+                    {
+                      "enchantment": "minecraft:frost_walker",
+                      "levels": 2
+                    }
+                  ]
+                }
+              }
+            },
+            "type": {
+              "bypasses_armor": false
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "wailing_warrior:boss_skill/warrior/give_weak"
+    }
+  }
+  

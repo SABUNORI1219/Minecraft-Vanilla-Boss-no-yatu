@@ -1,0 +1,17 @@
+[
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.05
+    },
+    {
+      "condition": "minecraft:entity_scores",
+      "entity": "this",
+      "scores": {
+        "default_cooldown_2": {
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  ]
+  

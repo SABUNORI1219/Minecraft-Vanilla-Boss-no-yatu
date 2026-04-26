@@ -1,0 +1,6 @@
+# 場合分け
+    execute as @e[tag=boss3] at @s anchored eyes if entity @e[type=#wailing_warrior:enemy_2,limit=1,sort=nearest,distance=..10] run summon minecraft:potion ^ ^ ^0.5 {Item:{id:"splash_potion",Count:1b,tag:{Potion:"strong_swiftness"}},Motion:[0.0d,-0.25d,0.0d],Tags:["launch_Potion"]}
+    execute as @e[tag=boss3] at @s anchored eyes if score @s warrior_health matches ..999 if predicate wailing_warrior:harming_potion_chance run summon minecraft:potion ^ ^ ^0.5 {Item:{id:"splash_potion",Count:1b,tag:{CustomPotionEffects:[{Id:7,Amplifier:3,Duration:20,ShowParticles:1b}],CustomPotionColor:4063298}},Motion:[0.0d,-0.25d,0.0d],Tags:["launch_Potion"]}
+    execute as @e[tag=boss3] at @s anchored eyes if entity @e[type=#wailing_warrior:enemy_2,limit=1,sort=nearest,distance=..10] run summon minecraft:potion ^ ^ ^0.5 {Item:{id:"splash_potion",Count:1b,tag:{Potion:"strong_strength"}},Motion:[0.0d,-0.25d,0.0d],Tags:["launch_Potion"]}
+# スケジュール化
+    schedule function wailing_warrior:boss_skill/warrior/random_potion 30s replace

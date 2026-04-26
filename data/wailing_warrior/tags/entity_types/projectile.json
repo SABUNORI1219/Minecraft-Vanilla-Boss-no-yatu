@@ -1,0 +1,20 @@
+{
+    "values": [
+        "minecraft:arrow",
+        "minecraft:spectral_arrow",
+        "minecraft:trident",
+        "minecraft:snowball",
+        "minecraft:egg",
+        "minecraft:ender_pearl",
+        "minecraft:experience_bottle",
+        "minecraft:firework_rocket",
+        "minecraft:fishing_bobber",
+        "minecraft:potion",
+        "minecraft:shulker_bullet",
+        "minecraft:small_fireball",
+        "minecraft:fireball",
+        "minecraft:dragon_fireball",
+        "minecraft:tnt",
+        "minecraft:end_crystal"
+    ]
+}

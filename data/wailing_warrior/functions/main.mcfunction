@@ -1,0 +1,3 @@
+function wailing_warrior:boss_property/warrior
+function wailing_warrior:boss_skill/default/detect
+function wailing_warrior:boss_skill/warrior/tick

@@ -1,0 +1,35 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:entity_hurt_player",
+        "conditions": {
+          "damage": {
+            "blocked": false,
+            "source_entity": {
+              "type": "minecraft:wither_skeleton",
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:netherite_axe"
+                  ],
+                  "enchantments": [
+                    {
+                      "enchantment": "minecraft:sharpness",
+                      "levels": 5
+                    }
+                  ]
+                }
+              }
+            },
+            "type": {
+              "bypasses_armor": false
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "wailing_warrior:boss_skill/warrior/deprive_freedom"
+    }
+  }
+  
